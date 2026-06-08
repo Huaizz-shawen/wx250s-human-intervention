@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Distribution / packaging
+.Python
+dist/
+*.egg-info/
+ssh/
+gitconfig

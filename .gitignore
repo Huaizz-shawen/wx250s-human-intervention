@@ -1,0 +1,28 @@
+# Local agent/runtime state
+.agents/
+.codex/
+.git/
+.git-unified/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# ROS2 build artifacts
+build/
+install/
+log/
+**/build/
+**/install/
+**/log/
+
+# Python packaging
+.Python
+dist/
+*.egg-info/
+
+# Local credentials/config
+ssh/
+gitconfig
